@@ -63,6 +63,43 @@ The system will be tested using 50 sample lost and found reports. Its performanc
 
 Developed as a student hackathon project.
 
+## Setup Instructions
+
+1. Install Python
+- Download Python from python.org.
+- Install Python on your computer.
+2. Download the project
+- Clone or download the project from GitHub.
+- Extract the ZIP file if downloaded.
+3. Open the project
+- Open the project folder in Visual Studio Code.
+- Open the terminal.
+4. Install the required libraries
+
+Run:
+pip install streamlit
+
+
+If your code uses other external libraries, install those too.
+
+5. Run the application
+
+Execute:
+streamlit run app.py
+
+
+6. Open the website
+- Streamlit will provide a local URL in the terminal.
+- Open that URL in your browser.
+- The Lost-and-Found Matcher website will be ready to use.
+
+Requirements
+- Python 3.x
+- Visual Studio Code (recommended)
+- Streamlit
+- SQLite3 (included with Python)
+- Internet connection for initial library installation
+
 ##  Project Status
 
-Currently under development.
+Completed
